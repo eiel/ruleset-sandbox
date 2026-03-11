@@ -1,3 +1,3 @@
 # ruleset-sandbox
 
-a
+a b
